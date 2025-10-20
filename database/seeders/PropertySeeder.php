@@ -5,7 +5,6 @@ namespace Database\Seeders;
 use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
 use App\Models\Property;
-use Illuminate\Support\Facades\Storage;
 
 class PropertySeeder extends Seeder
 {
@@ -14,7 +13,7 @@ class PropertySeeder extends Seeder
      */
     public function run(): void
     {
-        $csvFile = storage_path('app/property-data.csv');
+        $csvFile = database_path('data/properties.csv');
 
         if (!file_exists($csvFile)) {
             $this->command->error('CSV file not found at: ' . $csvFile);
@@ -37,6 +36,6 @@ class PropertySeeder extends Seeder
 
         fclose($handle);
 
-        $this->command->info('Properties seeded successfully!');
+        $this->command->info('Properties seeded successfully from CSV file!');
     }
 }

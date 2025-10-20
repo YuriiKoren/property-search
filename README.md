@@ -71,11 +71,21 @@ php artisan db:seed
 npm run build
 ```
 
-### 6. Start the server
+### 6. Start the development server
 
 ```bash
+# Option 1: Simple Laravel server
 php artisan serve
+
+# Option 2: Full development environment (recommended)
+composer run dev
 ```
+
+**Option 2** starts:
+- Laravel server (http://localhost:8000)
+- Vite dev server (http://localhost:5173) 
+- Queue worker
+- Log tailing
 
 Visit `http://localhost:8000` to see the application.
 
@@ -151,6 +161,8 @@ property-search/
 │   └── Models/
 │       └── Property.php              # Property model
 ├── database/
+│   ├── data/
+│   │   └── properties.csv            # Property data file
 │   ├── migrations/
 │   │   └── create_properties_table.php
 │   └── seeders/
@@ -165,8 +177,6 @@ property-search/
 │       └── welcome.blade.php         # Main template
 ├── routes/
 │   └── web.php                       # API routes
-└── storage/app/
-    └── property-data.csv             # Sample data
 ```
 
 ## 🎯 Features Implemented
