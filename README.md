@@ -82,10 +82,11 @@ composer run dev
 ```
 
 **Option 2** starts:
-- Laravel server (http://localhost:8000)
-- Vite dev server (http://localhost:5173) 
-- Queue worker
-- Log tailing
+
+-   Laravel server (http://localhost:8000)
+-   Vite dev server (http://localhost:5173)
+-   Queue worker
+-   Log tailing
 
 Visit `http://localhost:8000` to see the application.
 
